@@ -2,6 +2,7 @@ This is a list of all of the minimap regions, obtained from a save from Discord 
 
 To use the minimap, use the unlock minimap cheat from the Cheats dropdown. To use these, you'll need to modify the data tag that stores all of the unlocked map regions. We eventually plan to add a cheat that unlocks all regions.
 
+```
 /Game/FactoryGame/Interface/UI/Minimap/MapAreaPersistenLevel/Area_AbyssCliffs_1.Area_AbyssCliffs_1_C
 /Game/FactoryGame/Interface/UI/Minimap/MapAreaPersistenLevel/Area_DesertCanyons_1.Area_DesertCanyons_1_C
 /Game/FactoryGame/Interface/UI/Minimap/MapAreaPersistenLevel/Area_DuneDesert_1.Area_DuneDesert_1_C
@@ -34,3 +35,4 @@ To use the minimap, use the unlock minimap cheat from the Cheats dropdown. To us
 /Game/FactoryGame/Interface/UI/Minimap/MapAreaPersistenLevel/Area_WesternDuneForest_2.Area_WesternDuneForest_2_C
 /Game/FactoryGame/Interface/UI/Minimap/MapAreaPersistenLevel/Area_crater_1.Area_crater_1_C
 /Game/FactoryGame/Interface/UI/Minimap/MapAreaPersistenLevel/Area_crater_2.Area_crater_2_C
+```
